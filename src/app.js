@@ -3,6 +3,8 @@ const cors = require('cors');
 const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
 
+const taskRoutes = require('./routes/taskRoutes');
+
 const app = express();
 
 // Security Middlewares
@@ -20,5 +22,7 @@ app.use('/api/', limiter);
 
 // Base Route
 app.get('/health', (req, res) => res.status(200).json({ status: 'UP' }));
+
+app.use('/api/tasks', taskRoutes);
 
 module.exports = app;

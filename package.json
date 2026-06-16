@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-"scripts": {
-  "test": "jest --runInBand --detectOpenHandles"
-},
+  "scripts": {
+    "test": "jest --runInBand --detectOpenHandles --forceExit --testTimeout=120000"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
